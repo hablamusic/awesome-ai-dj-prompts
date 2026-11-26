@@ -146,7 +146,7 @@ Reggaetón 88-100 BPM, dembow dominicano 110-130, cumbia 85-105, bachata 115-135
 
 ## Relacionado
 
-- [bpm-key-finder](https://github.com/hablamusic/bpm-key-finder): detector de BPM y tonalidad · [camelot-wheel](https://github.com/hablamusic/camelot-wheel): rueda Camelot y mezcla armónica
+- [bpm-key-finder](https://github.com/hablamusic/bpm-key-finder): detector de BPM y tonalidad · [camelot-wheel](https://github.com/hablamusic/camelot-wheel): rueda Camelot y mezcla armónica · [suno-latin-producer](https://github.com/hablamusic/suno-latin-producer): prompts para Suno y revisor de letras
 - Guías: [prompts para mashups de DJ](https://hablamusic.com/es/learn/dj-mashup-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts) · [cómo hacer un mashup](https://hablamusic.com/es/learn/how-to-make-a-mashup?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts) · [cómo empezar a ser DJ](https://hablamusic.com/es/learn/how-to-start-djing?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts)
 
 ## Licencia

@@ -141,7 +141,7 @@ Reggaeton fica entre 88 e 100 BPM. Detalhes e áudio no [guia de reggaeton](http
 
 ## Relacionado
 
-- [bpm-key-finder](https://github.com/hablamusic/bpm-key-finder): detector de BPM e tom · [camelot-wheel](https://github.com/hablamusic/camelot-wheel): roda Camelot e mixagem harmônica
+- [bpm-key-finder](https://github.com/hablamusic/bpm-key-finder): detector de BPM e tom · [camelot-wheel](https://github.com/hablamusic/camelot-wheel): roda Camelot e mixagem harmônica · [suno-latin-producer](https://github.com/hablamusic/suno-latin-producer): prompts para Suno e revisor de letras
 - Guias: [prompts para mashups de DJ](https://hablamusic.com/pt/learn/dj-mashup-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts) · [como fazer um mashup](https://hablamusic.com/pt/learn/how-to-make-a-mashup?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts) · [como começar a discotecar](https://hablamusic.com/pt/learn/how-to-start-djing?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts)
 
 ## Licença

@@ -158,7 +158,7 @@ Add a genre to `data/genres.json` or a tool type to `data/types.json`, run `node
 
 ## Related
 
-- [bpm-key-finder](https://github.com/hablamusic/bpm-key-finder) · [camelot-wheel](https://github.com/hablamusic/camelot-wheel)
+- [bpm-key-finder](https://github.com/hablamusic/bpm-key-finder) · [camelot-wheel](https://github.com/hablamusic/camelot-wheel) · [suno-latin-producer](https://github.com/hablamusic/suno-latin-producer): Suno prompts and lyrics checker
 - Guides: [DJ mashup prompts](https://hablamusic.com/learn/dj-mashup-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts) · [how to make a mashup](https://hablamusic.com/learn/how-to-make-a-mashup?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts) · [how to start DJing](https://hablamusic.com/learn/how-to-start-djing?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts)
 
 ## License
