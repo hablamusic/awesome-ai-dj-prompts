@@ -1,12 +1,14 @@
 <div align="center">
 
-<img alt="awesome-ai-dj-prompts: prompts de música con IA para intros, outros, bases para remix y herramientas de percusión para DJ" src="assets/banner.svg" width="1280" height="320">
+<a href="https://hablamusic.github.io/awesome-ai-dj-prompts/es/"><img alt="Prompts de IA para DJ de HablaMusic: 60 prompts para intros, outros y bases de remix en 12 géneros, 19 probados" src="assets/social-preview.jpg" width="1280" height="640"></a>
 
 [![Licencia: CC BY 4.0](https://img.shields.io/badge/licencia-CC_BY_4.0-fb5607?style=flat-square&labelColor=1a1d20)](LICENSE)
 [![Prompts](https://img.shields.io/badge/prompts-60-fb5607?style=flat-square&labelColor=1a1d20)](data/prompts.json)
 [![Hecho por HablaMusic](https://img.shields.io/badge/hecho_por-HablaMusic-fb5607?style=flat-square&labelColor=1a1d20)](https://hablamusic.com/es/learn/dj-mashup-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts)
 
 **Prompts de texto a música que le dan al DJ herramientas útiles: intros para entrar, outros para salir, bases instrumentales para acapellas, loops de percusión y subidas con drop, con el BPM y la tonalidad Camelot ya escritos. Primero los géneros latinos.**
+
+<a href="https://hablamusic.github.io/awesome-ai-dj-prompts/es/"><b>▶ Busca y copia prompts</b></a> · filtra por género y uso, escucha los resultados probados
 
 </div>
 
@@ -17,6 +19,14 @@
 Una lista curada de <!-- N_PROMPTS -->60 prompts para generadores de música con IA (Google Lyria, modelos tipo Suno y otros modelos de texto a música), organizados como herramientas de DJ en <!-- N_GENRES -->12 géneros: reggaetón, dembow dominicano, cumbia, bachata, corridos tumbados, trap latino, afrobeats, amapiano, house, techno, drum and bass y phonk. Cada prompt indica tempo y tonalidad para que el resultado entre directo en tu set, y cada género enlaza a una guía con ejemplos de audio. Los datos están en JSON ([`data/`](data)), el Markdown se genera a partir de ellos, y 19 prompts reales aparecen con lo que el modelo produjo de verdad, medido con [bpm-key-finder](https://github.com/hablamusic/bpm-key-finder).
 
 Los prompts están en inglés a propósito: los modelos de música los siguen mejor así. Si quieres voces en español, añade `Spanish-language vocals`.
+
+## Empieza aquí
+
+1. **Abre el [buscador de prompts](https://hablamusic.github.io/awesome-ai-dj-prompts/es/)**: filtra por género (reggaetón, dembow, cumbia, house…) y uso (intro, outro, base para remix, drum tool, build-drop) y pulsa *Copiar*.
+2. **Pégalo en un generador de música con IA**, por ejemplo [HablaMusic](https://hablamusic.com/es/ai-music-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts). Deja el BPM y la tonalidad en el prompt.
+3. **Revisa lo que salió** con el [detector de BPM y tonalidad](https://hablamusic.github.io/bpm-key-finder/es/) gratis antes de etiquetarlo: la IA respeta el tempo y casi nunca la tonalidad.
+
+¿Prefieres archivos? Cada género tiene su página Markdown en [`prompts/`](prompts/) y todos los prompts están en [`data/prompts.json`](data/prompts.json).
 
 ## Géneros
 
@@ -142,3 +152,7 @@ Reggaetón 88-100 BPM, dembow dominicano 110-130, cumbia 85-105, bachata 115-135
 ## Licencia
 
 Prompts y datos: [CC BY 4.0](LICENSE) (menciona "HablaMusic" con un enlace). Scripts: MIT. Hecho por [HablaMusic](https://hablamusic.com/es?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts), generador de música con IA con herramientas de DJ gratis en el navegador, en español, inglés y portugués.
+
+## Autor
+
+Creado por **Vlad Yasinski**, consultor de crecimiento con IA ([roimobi.com](https://www.roimobi.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts) · [LinkedIn](https://www.linkedin.com/in/vlad-yasinski-ua5er/)), como parte de [HablaMusic](https://hablamusic.com/es?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts). Más herramientas DJ gratis: [github.com/hablamusic](https://github.com/hablamusic) · [hablamusic.github.io](https://hablamusic.github.io/).

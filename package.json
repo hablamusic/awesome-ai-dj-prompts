@@ -1,6 +1,6 @@
 {
   "name": "awesome-ai-dj-prompts",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "type": "module",
   "description": "AI music prompts for DJs: intros, outros, remix beds, drum tools and build-drops for reggaeton, dembow, cumbia, bachata, corridos tumbados, Latin trap, house, techno and more, with BPM and Camelot key; tested prompts with measured results.",

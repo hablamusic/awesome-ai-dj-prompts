@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="awesome-ai-dj-prompts: AI music prompts for DJ intros, outros, remix beds and drum tools" src="assets/banner.svg" width="1280" height="320">
-</picture>
+<a href="https://hablamusic.github.io/awesome-ai-dj-prompts/"><img alt="AI DJ Prompts by HablaMusic: 60 prompts for DJ intros, outros and remix beds in 12 genres, 19 tested" src="assets/social-preview.jpg" width="1280" height="640"></a>
 
 [![Awesome](https://img.shields.io/badge/awesome-list-fb5607?style=flat-square&labelColor=1a1d20)](#genres)
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC_BY_4.0-fb5607?style=flat-square&labelColor=1a1d20)](LICENSE)
@@ -12,6 +8,8 @@
 [![Made by HablaMusic](https://img.shields.io/badge/made_by-HablaMusic-fb5607?style=flat-square&labelColor=1a1d20)](https://hablamusic.com/learn/dj-mashup-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts)
 
 **Text-to-music prompts that give DJs usable tools: intros to mix in, outros to mix out, instrumental remix beds for acapellas, drum loops and build-drops, with the BPM and Camelot key written in. Latin genres first.**
+
+<a href="https://hablamusic.github.io/awesome-ai-dj-prompts/"><b>▶ Browse and copy prompts</b></a> · filter by genre and job, listen to tested results
 
 [Genres](#genres) · [Examples](#examples) · [Prompt anatomy](#prompt-anatomy) · [Tested prompts](#tested-prompts-what-ai-models-actually-deliver) · [Genre bridges](#genre-bridges) · [FAQ](#faq)
 
@@ -26,6 +24,14 @@ A curated set of <!-- N_PROMPTS -->60 prompts for AI music generators (Google Ly
 | **Built for the booth** | **Latin first** | **Honest about results** |
 |:---|:---|:---|
 | Five tool types per genre: DJ intro, DJ outro, remix bed, drum tool, build and drop. | Reggaeton, dembow, cumbia, bachata, corridos tumbados and Latin trap, with Spanish and Portuguese READMEs. | Written prompts are marked as such; tested ones show the measured BPM and key next to the requested ones. |
+
+## Start here
+
+1. **Open the [prompt browser](https://hablamusic.github.io/awesome-ai-dj-prompts/)**: filter by genre (reggaeton, dembow, cumbia, house…) and job (intro, outro, remix bed, drum tool, build-drop), then press *Copy*.
+2. **Paste it into an AI music generator**, for example [HablaMusic](https://hablamusic.com/ai-music-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts). Keep the BPM and key in the prompt.
+3. **Check what you got** with the free [BPM and key finder](https://hablamusic.github.io/bpm-key-finder/) before you tag it: AI follows the tempo, rarely the key ([data below](#tested-prompts-what-ai-models-actually-deliver)).
+
+Prefer files? Every genre has a Markdown page in [`prompts/`](prompts/) and all prompts are in [`data/prompts.json`](data/prompts.json).
 
 ## Genres
 
@@ -158,3 +164,7 @@ Add a genre to `data/genres.json` or a tool type to `data/types.json`, run `node
 ## License
 
 Prompts and data: [CC BY 4.0](LICENSE) (credit "HablaMusic" with a link). Scripts: MIT. Made by [HablaMusic](https://hablamusic.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts), an AI music generator with free in-browser DJ tools in English, Spanish and Portuguese.
+
+## Author
+
+Built by **Vlad Yasinski**, AI growth consultant ([roimobi.com](https://www.roimobi.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts) · [LinkedIn](https://www.linkedin.com/in/vlad-yasinski-ua5er/)), as part of [HablaMusic](https://hablamusic.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts). More free DJ tools: [github.com/hablamusic](https://github.com/hablamusic) · [hablamusic.github.io](https://hablamusic.github.io/).

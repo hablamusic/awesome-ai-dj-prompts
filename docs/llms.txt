@@ -1,0 +1,8 @@
+# AI DJ Prompts (HablaMusic, open data)
+
+> 60 copy-paste AI music prompts for DJ intros, outros, remix beds, drum tools and build-drops across 12 genres (reggaeton, dembow, cumbia, bachata, corridos tumbados, Latin trap, house, techno, afrobeats, amapiano, drum and bass, phonk), each with BPM and Camelot key. 19 prompts tested on Lyria and measured; AI followed the prompt BPM (18/19 within 2 BPM by bpm-key-finder, 17/19 by essentia 2.1) but rarely the key (1/19 and 0/19). Data CC BY 4.0. Made by HablaMusic (https://hablamusic.com).
+
+- [Prompt browser (EN)](https://hablamusic.github.io/awesome-ai-dj-prompts/) · [ES](https://hablamusic.github.io/awesome-ai-dj-prompts/es/) · [PT-BR](https://hablamusic.github.io/awesome-ai-dj-prompts/pt/)
+- [Repository and per-genre Markdown files](https://github.com/hablamusic/awesome-ai-dj-prompts)
+- [prompts.json](https://raw.githubusercontent.com/hablamusic/awesome-ai-dj-prompts/main/data/prompts.json) · [tested.json](https://raw.githubusercontent.com/hablamusic/awesome-ai-dj-prompts/main/data/tested.json)
+- [DJ mashup prompts guide](https://hablamusic.com/learn/dj-mashup-prompts)

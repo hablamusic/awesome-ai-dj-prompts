@@ -1,12 +1,14 @@
 <div align="center">
 
-<img alt="awesome-ai-dj-prompts: prompts de música com IA para intros, outros, bases de remix e ferramentas de percussão para DJ" src="assets/banner.svg" width="1280" height="320">
+<a href="https://hablamusic.github.io/awesome-ai-dj-prompts/pt/"><img alt="Prompts de IA para DJ da HablaMusic: 60 prompts para intros, outros e bases de remix em 12 gêneros, 19 testados" src="assets/social-preview.jpg" width="1280" height="640"></a>
 
 [![Licença: CC BY 4.0](https://img.shields.io/badge/licença-CC_BY_4.0-fb5607?style=flat-square&labelColor=1a1d20)](LICENSE)
 [![Prompts](https://img.shields.io/badge/prompts-60-fb5607?style=flat-square&labelColor=1a1d20)](data/prompts.json)
 [![Feito pela HablaMusic](https://img.shields.io/badge/feito_pela-HablaMusic-fb5607?style=flat-square&labelColor=1a1d20)](https://hablamusic.com/pt/learn/dj-mashup-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts)
 
 **Prompts de texto para música que viram ferramentas de DJ: intros para entrar, outros para sair, bases instrumentais para acapellas, loops de percussão e builds com drop, com BPM e tom Camelot já escritos. Gêneros latinos primeiro.**
+
+<a href="https://hablamusic.github.io/awesome-ai-dj-prompts/pt/"><b>▶ Busque e copie prompts</b></a> · filtre por gênero e uso, ouça os resultados testados
 
 </div>
 
@@ -17,6 +19,14 @@
 Uma lista curada de <!-- N_PROMPTS -->60 prompts para geradores de música com IA (Google Lyria, modelos tipo Suno e outros modelos de texto para música), organizados como ferramentas de DJ em <!-- N_GENRES -->12 gêneros: reggaeton, dembow dominicano, cumbia, bachata, corridos tumbados, trap latino, afrobeats, amapiano, house, techno, drum and bass e phonk. Cada prompt traz o tempo e o tom para o resultado entrar direto no set, e cada gênero tem link para um guia com exemplos em áudio. Os dados estão em JSON ([`data/`](data)), o Markdown é gerado a partir deles, e 19 prompts reais aparecem com o que o modelo realmente entregou, medido com o [bpm-key-finder](https://github.com/hablamusic/bpm-key-finder).
 
 Os prompts ficam em inglês de propósito: os modelos de música seguem melhor assim. Para vocal em português, acrescente `Brazilian Portuguese vocals`.
+
+## Comece aqui
+
+1. **Abra o [buscador de prompts](https://hablamusic.github.io/awesome-ai-dj-prompts/pt/)**: filtre por gênero (reggaeton, dembow, cumbia, house…) e uso (intro, outro, base para remix, drum tool, build-drop) e clique em *Copiar*.
+2. **Cole num gerador de música com IA**, por exemplo a [HablaMusic](https://hablamusic.com/pt/ai-music-generator?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts). Mantenha BPM e tom no prompt.
+3. **Confira o resultado** no [detector de BPM e tom](https://hablamusic.github.io/bpm-key-finder/pt/) grátis antes de etiquetar: a IA segue o andamento e quase nunca o tom.
+
+Prefere arquivos? Cada gênero tem uma página Markdown em [`prompts/`](prompts/) e todos os prompts estão em [`data/prompts.json`](data/prompts.json).
 
 ## Gêneros
 
@@ -137,3 +147,7 @@ Reggaeton fica entre 88 e 100 BPM. Detalhes e áudio no [guia de reggaeton](http
 ## Licença
 
 Prompts e dados: [CC BY 4.0](LICENSE) (cite "HablaMusic" com link). Scripts: MIT. Feito pela [HablaMusic](https://hablamusic.com/pt?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts), gerador de música com IA com ferramentas de DJ grátis no navegador, em português, inglês e espanhol.
+
+## Autor
+
+Criado por **Vlad Yasinski**, consultor de crescimento com IA ([roimobi.com](https://www.roimobi.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts) · [LinkedIn](https://www.linkedin.com/in/vlad-yasinski-ua5er/)), como parte da [HablaMusic](https://hablamusic.com/pt?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts). Mais ferramentas de DJ grátis: [github.com/hablamusic](https://github.com/hablamusic) · [hablamusic.github.io](https://hablamusic.github.io/).
