@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this in research or a publication, please cite it.
+title: awesome-ai-dj-prompts
+abstract: "AI music prompts for DJs: intros, outros, remix beds, drum tools and build-drops for reggaeton, dembow, cumbia, bachata, corridos tumbados, Latin trap, house, techno and more, with BPM and Camelot key; tested prompts with measured results."
+type: software
+authors:
+  - name: HablaMusic
+    website: https://hablamusic.com
+repository-code: https://github.com/hablamusic/awesome-ai-dj-prompts
+license: MIT
+version: 0.1.0
+date-released: "2026-11-26"

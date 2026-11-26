@@ -1,0 +1,17 @@
+[
+  {"id": "intro", "name": "DJ intro", "name_es": "Intro para DJ", "name_pt": "Intro para DJ",
+   "use": "Mix-in section: drums first, then bass, no vocals, so you can blend it over the previous track.",
+   "template": "{genre}, {bpm} BPM, {key}, DJ intro, instrumental, no vocals, starts with drums and percussion only, {sound}, bass and chords enter later, steady groove, clean mix"},
+  {"id": "outro", "name": "DJ outro", "name_es": "Outro para DJ", "name_pt": "Outro para DJ",
+   "use": "Mix-out section: melody drops away and the beat stays steady to the end, so the next track can take over.",
+   "template": "{genre}, {bpm} BPM, {key}, DJ outro, instrumental, no vocals, {sound}, melody fades out first, drums and bass keep a steady groove until the end, no tempo change"},
+  {"id": "remix-bed", "name": "Remix bed (instrumental for an acapella)", "name_es": "Base para remix (instrumental para un acapella)", "name_pt": "Base para remix (instrumental para um acapella)",
+   "use": "A beat to put a vocal over. Set BPM and key to the acapella's (measure them with bpm-key-finder).",
+   "template": "{genre} instrumental, {bpm} BPM, {key}, remix beat, no vocals, {sound}, simple chord loop that leaves room for a lead vocal, punchy and clean, steady tempo"},
+  {"id": "drum-tool", "name": "Drum tool", "name_es": "Herramienta de percusión", "name_pt": "Ferramenta de percussão",
+   "use": "Percussion-only loop to layer under another track or to bridge two songs.",
+   "template": "{genre} percussion loop, {bpm} BPM, drums and percussion only, no melody, no bass, no vocals, {drums}, tight groove, DJ tool"},
+  {"id": "build-drop", "name": "Build and drop", "name_es": "Subida y drop", "name_pt": "Build e drop",
+   "use": "Energy peak for the middle of a set: tension build, short break, full drop.",
+   "template": "{genre}, {bpm} BPM, {key}, energetic, rising build-up with snare roll and filter sweep, short silence, then a full drop, {sound}, festival energy, instrumental"}
+]

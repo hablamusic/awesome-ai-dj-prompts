@@ -1,0 +1,222 @@
+[
+  {
+    "id": "reggaeton",
+    "name": "Reggaeton",
+    "name_es": "Reggaetón",
+    "name_pt": "Reggaeton",
+    "bpm": [
+      88,
+      100
+    ],
+    "keys": [
+      "A minor",
+      "F minor",
+      "G minor"
+    ],
+    "half_time": false,
+    "sound": "dembow drums, deep 808 bass, plucked synth, perreo percussion",
+    "page": "/es/genres/reggaeton",
+    "page_en": "/genres/reggaeton",
+    "drums": "dembow kick and snare pattern, shakers, timbales"
+  },
+  {
+    "id": "dembow",
+    "name": "Dominican dembow",
+    "name_es": "Dembow dominicano",
+    "name_pt": "Dembow dominicano",
+    "bpm": [
+      110,
+      130
+    ],
+    "keys": [
+      "D minor",
+      "F minor",
+      "A minor"
+    ],
+    "half_time": false,
+    "sound": "fast dembow drums, dry snare, deep 808, sparse synth stabs, crowd shouts",
+    "page": "/es/genres/dembow",
+    "drums": "fast dembow kick and dry snare, hand claps, shakers"
+  },
+  {
+    "id": "cumbia",
+    "name": "Cumbia",
+    "name_es": "Cumbia",
+    "name_pt": "Cumbia",
+    "bpm": [
+      85,
+      105
+    ],
+    "keys": [
+      "G major",
+      "A minor",
+      "E minor"
+    ],
+    "half_time": false,
+    "sound": "güiro, congas, accordion or keyboard organ lead, syncopated bass",
+    "page": "/es/genres/cumbia",
+    "drums": "güiro, congas, timbales, cowbell"
+  },
+  {
+    "id": "bachata",
+    "name": "Bachata",
+    "name_es": "Bachata",
+    "name_pt": "Bachata",
+    "bpm": [
+      115,
+      135
+    ],
+    "keys": [
+      "E minor",
+      "A minor",
+      "D minor"
+    ],
+    "half_time": false,
+    "sound": "requinto guitar arpeggios, bongo, güira, syncopated bass",
+    "page": "/es/genres/bachata",
+    "drums": "bongo, güira, tight kick"
+  },
+  {
+    "id": "corridos-tumbados",
+    "name": "Corridos tumbados",
+    "name_es": "Corridos tumbados",
+    "name_pt": "Corridos tumbados",
+    "bpm": [
+      120,
+      150
+    ],
+    "keys": [
+      "A minor",
+      "E minor",
+      "G major"
+    ],
+    "half_time": true,
+    "sound": "12-string requinto guitar, acoustic bass guitar (tololoche), trap hi-hats, soft 808",
+    "page": "/es/genres/corridos",
+    "drums": "trap hi-hats, soft kick, finger snaps, light shaker"
+  },
+  {
+    "id": "latin-trap",
+    "name": "Latin trap",
+    "name_es": "Trap latino",
+    "name_pt": "Trap latino",
+    "bpm": [
+      130,
+      150
+    ],
+    "keys": [
+      "C minor",
+      "F minor",
+      "G minor"
+    ],
+    "half_time": true,
+    "sound": "hard 808, rolling triplet hi-hats, snare on beat 3, dark piano or bells",
+    "page": "/es/genres/latin-trap",
+    "drums": "trap kick, snare on beat 3, rolling triplet hi-hats"
+  },
+  {
+    "id": "afrobeats",
+    "name": "Afrobeats",
+    "name_es": "Afrobeats",
+    "name_pt": "Afrobeats",
+    "bpm": [
+      98,
+      110
+    ],
+    "keys": [
+      "F minor",
+      "G major"
+    ],
+    "half_time": false,
+    "sound": "syncopated percussion, shaker, conga, palm-muted guitar, warm bass",
+    "page": "/genres/afrobeats",
+    "drums": "shaker, conga, talking drum, rimshot"
+  },
+  {
+    "id": "amapiano",
+    "name": "Amapiano",
+    "name_es": "Amapiano",
+    "name_pt": "Amapiano",
+    "bpm": [
+      110,
+      115
+    ],
+    "keys": [
+      "F minor"
+    ],
+    "half_time": false,
+    "sound": "log drum bass, shakers, sparse piano stabs, deep house chords",
+    "page": "/genres/afrobeats",
+    "drums": "log drum, shakers, wood blocks, soft kick"
+  },
+  {
+    "id": "house",
+    "name": "House",
+    "name_es": "House",
+    "name_pt": "House",
+    "bpm": [
+      120,
+      128
+    ],
+    "keys": [
+      "A minor"
+    ],
+    "half_time": false,
+    "sound": "four-on-the-floor kick, offbeat open hats, piano stabs, deep bassline",
+    "page": "/genres/electronic",
+    "drums": "four-on-the-floor kick, offbeat open hats, claps"
+  },
+  {
+    "id": "techno",
+    "name": "Techno",
+    "name_es": "Techno",
+    "name_pt": "Techno",
+    "bpm": [
+      126,
+      140
+    ],
+    "keys": [
+      "F minor"
+    ],
+    "half_time": false,
+    "sound": "pounding kick, rumble bass, metallic percussion, hypnotic synth loop",
+    "page": "/genres/electronic",
+    "drums": "pounding kick, metallic hats, rumble"
+  },
+  {
+    "id": "drum-and-bass",
+    "name": "Drum and bass",
+    "name_es": "Drum and bass",
+    "name_pt": "Drum and bass",
+    "bpm": [
+      170,
+      176
+    ],
+    "keys": [
+      "G minor"
+    ],
+    "half_time": false,
+    "sound": "breakbeat drums, sub bass, reese bass, atmospheric pads",
+    "page": "/genres/electronic",
+    "drums": "fast breakbeat, amen-style break, ghost snares"
+  },
+  {
+    "id": "phonk",
+    "name": "Drift phonk",
+    "name_es": "Phonk",
+    "name_pt": "Phonk",
+    "bpm": [
+      130,
+      150
+    ],
+    "keys": [
+      "F minor",
+      "G minor",
+      "C minor"
+    ],
+    "half_time": false,
+    "sound": "distorted 808, cowbell melody, rolling hi-hats, Memphis-style vocal chops",
+    "page": "/genres/phonk",
+    "drums": "distorted kick, cowbell, rolling hi-hats"
+  }
+]

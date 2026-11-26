@@ -1,0 +1,401 @@
+[
+  {
+    "genre": "bachata",
+    "title": "Llorando en la Barra",
+    "prompt": "bachata, 132 BPM, C minor, lonely late night, bright lead guitar arpeggios, bongo, güira, syncopated bass, Spanish-language vocals, male vocal",
+    "prompt_bpm": 132,
+    "prompt_key": "C minor",
+    "measured": {
+      "bpm": 130,
+      "key": "F minor",
+      "camelot": "4A"
+    },
+    "audio": "https://hablamusic.com/examples/genres-bachata/1.mp3",
+    "page": "https://hablamusic.com/es/genres/bachata",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 129.8,
+      "key": "Bb minor"
+    }
+  },
+  {
+    "genre": "bachata urbana",
+    "title": "Tu Perfume",
+    "prompt": "urban bachata, 124 BPM, A minor, romantic, smooth, requinto guitar, bongo, güira, soft R&B pads, modern mix, Spanish-language vocals, male and female duet",
+    "prompt_bpm": 124,
+    "prompt_key": "A minor",
+    "measured": {
+      "bpm": 124,
+      "key": "B minor",
+      "camelot": "10A"
+    },
+    "audio": "https://hablamusic.com/examples/genres-bachata/2.mp3",
+    "page": "https://hablamusic.com/es/genres/bachata",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 124.1,
+      "key": "A major"
+    }
+  },
+  {
+    "genre": "bachata",
+    "title": "Despacito el Corazón",
+    "prompt": "sensual bachata, 118 BPM, D minor, intimate, slow, nylon requinto, light bongo, güira, warm bass, breathy vocal, Spanish-language vocals, female vocal",
+    "prompt_bpm": 118,
+    "prompt_key": "D minor",
+    "measured": {
+      "bpm": 119,
+      "key": "B minor",
+      "camelot": "10A"
+    },
+    "audio": "https://hablamusic.com/examples/genres-bachata/3.mp3",
+    "page": "https://hablamusic.com/es/genres/bachata",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 118.8,
+      "key": "B minor"
+    }
+  },
+  {
+    "genre": "corridos tumbados",
+    "title": "Desde Abajo",
+    "prompt": "corridos tumbados, 140 BPM, A minor, confident, laid-back, 12-string requinto guitar, acoustic rhythm guitar, tololoche bass, light trap hi-hats, Spanish-language vocals, male vocal",
+    "prompt_bpm": 140,
+    "prompt_key": "A minor",
+    "measured": {
+      "bpm": 140.4,
+      "key": "A major",
+      "camelot": "11B"
+    },
+    "audio": "https://hablamusic.com/examples/genres-corridos/1.mp3",
+    "page": "https://hablamusic.com/es/genres/corridos",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 139.8,
+      "key": "A major"
+    }
+  },
+  {
+    "genre": "corrido",
+    "title": "El de la Troca Blanca",
+    "prompt": "traditional corrido, 120 BPM, G major, storytelling, proud, accordion, bajo sexto, tuba, snare drum, waltz-like feel, Spanish-language vocals, male vocal",
+    "prompt_bpm": 120,
+    "prompt_key": "G major",
+    "measured": {
+      "bpm": 120,
+      "key": "Eb major",
+      "camelot": "5B"
+    },
+    "audio": "https://hablamusic.com/examples/genres-corridos/2.mp3",
+    "page": "https://hablamusic.com/es/genres/corridos",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 122.4,
+      "key": "Eb major"
+    }
+  },
+  {
+    "genre": "corridos tumbados",
+    "title": "Madrugada en Culiacán",
+    "prompt": "sad corridos tumbados, 132 BPM, E minor, melancholic, requinto guitar runs, tololoche, soft trumpets, intimate vocal, Spanish-language vocals, male vocal",
+    "prompt_bpm": 132,
+    "prompt_key": "E minor",
+    "measured": {
+      "bpm": 133,
+      "key": "F# major",
+      "camelot": "2B"
+    },
+    "audio": "https://hablamusic.com/examples/genres-corridos/3.mp3",
+    "page": "https://hablamusic.com/es/genres/corridos",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 132.2,
+      "key": "B major"
+    }
+  },
+  {
+    "genre": "cumbia",
+    "title": "La Pollera Azul",
+    "prompt": "colombian cumbia, 92 BPM, G major, festive, warm, accordion, guacharaca, tambora, gaita flute, bouncy bass, live band feel, Spanish-language vocals, male vocal",
+    "prompt_bpm": 92,
+    "prompt_key": "G major",
+    "measured": {
+      "bpm": 92,
+      "key": "C minor",
+      "camelot": "5A"
+    },
+    "audio": "https://hablamusic.com/examples/genres-cumbia/1.mp3",
+    "page": "https://hablamusic.com/es/genres/cumbia",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 91.9,
+      "key": "C minor"
+    }
+  },
+  {
+    "genre": "cumbia sonidera",
+    "title": "Baila Sonidero",
+    "prompt": "cumbia sonidera, 96 BPM, A minor, nostalgic, danceable, keyboard organ lead, güiro, congas, echo effects, shouted dedications, Spanish-language vocals, male vocal",
+    "prompt_bpm": 96,
+    "prompt_key": "A minor",
+    "measured": {
+      "bpm": 96,
+      "key": "C minor",
+      "camelot": "5A"
+    },
+    "audio": "https://hablamusic.com/examples/genres-cumbia/2.mp3",
+    "page": "https://hablamusic.com/es/genres/cumbia",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 96.0,
+      "key": "C minor"
+    }
+  },
+  {
+    "genre": "cumbia villera",
+    "title": "Noche de Barrio",
+    "prompt": "cumbia villera, 100 BPM, E minor, gritty, party, keytar synth lead, güira, timbales, straight bass, Spanish-language vocals, female vocal",
+    "prompt_bpm": 100,
+    "prompt_key": "E minor",
+    "measured": {
+      "bpm": 100,
+      "key": "A minor",
+      "camelot": "8A"
+    },
+    "audio": "https://hablamusic.com/examples/genres-cumbia/3.mp3",
+    "page": "https://hablamusic.com/es/genres/cumbia",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 100.0,
+      "key": "C major"
+    }
+  },
+  {
+    "genre": "dembow",
+    "title": "Coro de Esquina",
+    "prompt": "dominican dembow, 118 BPM, D minor, energetic, raw, fast dembow drums, dry snare, 808 bass slides, siren synth, chanted hook, street party energy, Spanish-language vocals, male vocal",
+    "prompt_bpm": 118,
+    "prompt_key": "D minor",
+    "measured": {
+      "bpm": 118,
+      "key": "C major",
+      "camelot": "8B"
+    },
+    "audio": "https://hablamusic.com/examples/genres-dembow/1.mp3",
+    "page": "https://hablamusic.com/es/genres/dembow",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 117.9,
+      "key": "C minor"
+    }
+  },
+  {
+    "genre": "dembow",
+    "title": "Tiguerona",
+    "prompt": "dominican dembow, 122 BPM, F minor, playful, bouncy, dembow drums, rimshot, short vocal chops, bright lead synth, call-and-response chorus, Spanish-language vocals, female vocal",
+    "prompt_bpm": 122,
+    "prompt_key": "F minor",
+    "measured": {
+      "bpm": 122,
+      "key": "G major",
+      "camelot": "9B"
+    },
+    "audio": "https://hablamusic.com/examples/genres-dembow/2.mp3",
+    "page": "https://hablamusic.com/es/genres/dembow",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 122.2,
+      "key": "G minor"
+    }
+  },
+  {
+    "genre": "dembow",
+    "title": "Ta To Bien",
+    "prompt": "dembow, 115 BPM, A minor, hypnotic, minimal, dembow drums, deep 808, sparse piano stabs, crowd shouts, Spanish-language vocals, male vocal",
+    "prompt_bpm": 115,
+    "prompt_key": "A minor",
+    "measured": {
+      "bpm": 92,
+      "key": "Bb minor",
+      "camelot": "3A"
+    },
+    "audio": "https://hablamusic.com/examples/genres-dembow/3.mp3",
+    "page": "https://hablamusic.com/es/genres/dembow",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 114.9,
+      "key": "C# major"
+    }
+  },
+  {
+    "genre": "latin trap",
+    "title": "Sin Miedo",
+    "prompt": "latin trap, 140 BPM, C minor, dark, confident, rolling hi-hats, deep 808, eerie piano melody, autotuned vocals, Spanish-language vocals, male vocal",
+    "prompt_bpm": 140,
+    "prompt_key": "C minor",
+    "measured": {
+      "bpm": 140,
+      "key": "E major",
+      "camelot": "12B"
+    },
+    "audio": "https://hablamusic.com/examples/genres-latin-trap/1.mp3",
+    "page": "https://hablamusic.com/es/genres/latin-trap",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 140.1,
+      "key": "A minor"
+    }
+  },
+  {
+    "genre": "latin trap",
+    "title": "Lluvia en el Parabrisas",
+    "prompt": "melodic latin trap, 136 BPM, F minor, melancholic, rainy night, sliding 808, reverb guitar loop, soft hi-hats, emotional autotuned vocal, Spanish-language vocals, male vocal",
+    "prompt_bpm": 136,
+    "prompt_key": "F minor",
+    "measured": {
+      "bpm": 135,
+      "key": "B major",
+      "camelot": "1B"
+    },
+    "audio": "https://hablamusic.com/examples/genres-latin-trap/2.mp3",
+    "page": "https://hablamusic.com/es/genres/latin-trap",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 134.9,
+      "key": "B major"
+    }
+  },
+  {
+    "genre": "latin trap",
+    "title": "Reina del Bloque",
+    "prompt": "latin trap, 145 BPM, G minor, aggressive, bold, hard 808, triplet hi-hats, dark synth bells, punchy snare, Spanish-language vocals, female vocal",
+    "prompt_bpm": 145,
+    "prompt_key": "G minor",
+    "measured": {
+      "bpm": 145,
+      "key": "Ab major",
+      "camelot": "4B"
+    },
+    "audio": "https://hablamusic.com/examples/genres-latin-trap/3.mp3",
+    "page": "https://hablamusic.com/es/genres/latin-trap",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 144.9,
+      "key": "Eb major"
+    }
+  },
+  {
+    "genre": "reggaeton",
+    "title": "Calor de Febrero",
+    "prompt": "reggaeton, 94 BPM, A minor, sensual, bright, dembow drums, plucked synth, deep bass, vocal chops, modern Latin pop production, Spanish-language vocals, male vocal",
+    "prompt_bpm": 94,
+    "prompt_key": "A minor",
+    "measured": {
+      "bpm": 94,
+      "key": "Bb minor",
+      "camelot": "3A"
+    },
+    "audio": "https://hablamusic.com/examples/genres-reggaeton/1.mp3",
+    "page": "https://hablamusic.com/es/genres/reggaeton",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 93.9,
+      "key": "Bb minor"
+    }
+  },
+  {
+    "genre": "perreo",
+    "title": "Perreo en la Azotea",
+    "prompt": "perreo, 96 BPM, F minor, dark, hypnotic, dembow drums, 808 bass, perreo percussion, bright mix, Spanish-language vocals, female vocal",
+    "prompt_bpm": 96,
+    "prompt_key": "F minor",
+    "measured": {
+      "bpm": 96,
+      "key": "C major",
+      "camelot": "8B"
+    },
+    "audio": "https://hablamusic.com/examples/genres-reggaeton/2.mp3",
+    "page": "https://hablamusic.com/es/genres/reggaeton",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 96.0,
+      "key": "C major"
+    }
+  },
+  {
+    "genre": "latin pop",
+    "title": "Verano Eterno",
+    "prompt": "latin pop, 98 BPM, G minor, sunny, playful, plucked synth, congas, deep bass, handclaps, Spanish-language vocals, male and female duet",
+    "prompt_bpm": 98,
+    "prompt_key": "G minor",
+    "measured": {
+      "bpm": 98,
+      "key": "C major",
+      "camelot": "8B"
+    },
+    "audio": "https://hablamusic.com/examples/genres-reggaeton/3.mp3",
+    "page": "https://hablamusic.com/es/genres/reggaeton",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 98.0,
+      "key": "C major"
+    }
+  },
+  {
+    "genre": "reggaeton",
+    "title": "Sin Prisa",
+    "prompt": "reggaeton, 90 BPM, A minor, smooth, late-night, dembow drums, soft pads, rolling bass, autotuned ad-libs, Spanish-language vocals, low male vocal",
+    "prompt_bpm": 90,
+    "prompt_key": "A minor",
+    "measured": {
+      "bpm": 90,
+      "key": "A minor",
+      "camelot": "8A"
+    },
+    "audio": "https://hablamusic.com/examples/genres-reggaeton/4.mp3",
+    "page": "https://hablamusic.com/es/genres/reggaeton",
+    "model": "Lyria (via HablaMusic)",
+    "duration_sec": 30,
+    "reference": {
+      "tool": "essentia 2.1 KeyExtractor(edma) + RhythmExtractor2013",
+      "bpm": 89.8,
+      "key": "E minor"
+    }
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "name": "awesome-ai-dj-prompts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AI music prompts for DJs: intros, outros, remix beds, drum tools and build-drops for reggaeton, dembow, cumbia, bachata, corridos tumbados, Latin trap, house, techno and more, with BPM and Camelot key; tested prompts with measured results.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node test/run.js"
+  },
+  "license": "CC-BY-4.0",
+  "author": "HablaMusic <support@hablamusic.com> (https://hablamusic.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hablamusic/awesome-ai-dj-prompts.git"
+  },
+  "keywords": [
+    "awesome",
+    "awesome-list",
+    "ai-music",
+    "ai-dj",
+    "prompts",
+    "text-to-music",
+    "lyria",
+    "suno-prompts",
+    "dj",
+    "dj-tools",
+    "reggaeton",
+    "dembow",
+    "cumbia",
+    "corridos",
+    "latin-music",
+    "remix",
+    "camelot"
+  ]
+}
