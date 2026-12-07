@@ -163,7 +163,7 @@ Add a genre to `data/genres.json` or a tool type to `data/types.json`, run `node
 
 ## License
 
-Prompts and data: [CC BY 4.0](LICENSE) (credit "HablaMusic" with a link). Scripts: MIT. Made by [HablaMusic](https://hablamusic.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts), an AI music generator with free in-browser DJ tools in English, Spanish and Portuguese.
+Prompts, data and docs: CC BY 4.0 ([LICENSE](LICENSE)), credit "HablaMusic" with a link. Scripts: MIT ([LICENSE-CODE](LICENSE-CODE)). Which paths fall under which: see [NOTICE](NOTICE). Made by [HablaMusic](https://hablamusic.com/?utm_source=github&utm_medium=readme&utm_campaign=awesome-ai-dj-prompts), an AI music generator with free in-browser DJ tools in English, Spanish and Portuguese.
 
 ## Author
 
